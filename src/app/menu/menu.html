@@ -1,0 +1,23 @@
+<div class="body">
+
+  <div class="date-time">
+    <h4>{{dayName}} - {{date}}, {{monthName}} | {{hours}} : {{minutes}} : {{seconds}} {{ampm}}</h4>
+  </div>
+
+  <div class="apps">
+    <div class="menu-apps">
+      <button routerLink="/stats-game">Game Stats</button>
+      <button>100% Games</button>
+      <button routerLink="/game">MiniGames</button>
+      <button routerLink="/">Home</button>
+      <button>Projects</button>
+      <button>Future</button>
+      <button routerLink="/music">BioMusic</button>
+    </div>
+  </div>
+
+  <div class="router-outlet">
+    <router-outlet></router-outlet>
+  </div>
+
+</div>

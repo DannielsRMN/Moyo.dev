@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Mozilla+Text:wght@200..700&display=swap');
+
+.body{
+  width: 100vw;
+  height: auto;
+
+  background-color: #fbfbfb;
+
+  display: flex;
+  justify-content: center;
+
+  color: #3a4b58;
+  font-family: "Bebas Neue", sans-serif;
+}
+
+.header{
+  width: 100vw;
+  height: 75vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  margin-top: 15px;
+
+  background-color: #fbfbfb;
+}
+
+.title{
+  width: 90%;
+  height: auto;
+
+  color: #191825;
+}
+
+.title h1{
+  margin: 0;
+  margin-bottom: 8px;
+
+  font-family: "Mozilla Text", sans-serif;
+  font-weight: 400;
+  font-size: 25px;
+  letter-spacing: 2.5px;
+}
+
+.content{
+  width: 90%;
+  height: 85%;
+
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+
+  background-color: #fbfbfb;
+}
+
+.banner{
+  width: 65%;
+  height: 100%;
+
+  border-radius: 5px;
+
+  background-color: #1e262c;
+
+  background-image: url(/backgrounds/home-bg.jpg);
+  background-position: center;
+  background-size: cover;
+
+}
+
+.box{
+  width: 35%;
+  height: 90%;
+
+  border-radius: 0px 8px 8px 0px;
+
+  display: flex;
+  justify-content: center;
+
+  background: linear-gradient(90deg, #3a4b58 5%, #657780 100%);
+}
+
+.box-content{
+  width: 90%;
+  height: auto;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  color: #fbfbfb;
+  font-size: 14px;
+  font-weight: 400;
+  font-family: "Mozilla Text", sans-serif;
+}
+
+.box-content h2{
+  width: 90%;
+
+  margin: 0;
+  margin-bottom: 15px;
+
+  font-family: "Mozilla Text", sans-serif;
+  font-size: 25px;
+  font-weight: 600;
+}
